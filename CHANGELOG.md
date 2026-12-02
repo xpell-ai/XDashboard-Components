@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.0] — Unreleased candidate
+
+Aligns the Dashboard object pack with the 2.1.0 Core and UI packages.
+
 ## [2.0.8] — 2026-11-13 (unreleased candidate)
 
 - Preserve reusable shell children; refresh editable page-header regions with stable IDs; respect timestamp offsets in current-day metrics; clear legacy dense list styling while honoring authored density.
