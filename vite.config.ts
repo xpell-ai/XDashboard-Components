@@ -15,10 +15,7 @@ export default defineConfig({
     },
     cssCodeSplit: false, // ✅ one dist/xdashboard.css (good for a UI lib)
     rollupOptions: {
-      external: [
-        "@xpell/ui",
-        "@xpell/core"
-      ],
+      external: [/^@xpell\/(?:ui|core)(?:\/|$)/],
       output: {
         exports: "named",
         assetFileNames: (assetInfo) => {
